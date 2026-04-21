@@ -1,0 +1,16 @@
+# 邮箱配置
+EMAIL_ADDRESS=598669236@qq.com
+EMAIL_PASSWORD=123456
+
+# IMAP服务器配置（Gmail示例）
+IMAP_SERVER=imap.qq.com
+IMAP_PORT=993
+
+# Qwen (DashScope) API配置
+DASHSCOPE_API_KEY=your_dashscope_api_key_here
+DASHSCOPE_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
+QWEN_MODEL=qwen-plus
+
+# 下载目录
+DOWNLOAD_DIR=./papers
+REPORTS_DIR=./reports
